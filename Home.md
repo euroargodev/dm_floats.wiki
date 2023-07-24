@@ -1,0 +1,33 @@
+Dialog boxes from MAIN-write_dmqc.m
+
+Examples:
+
+Cycles 1-50 the salinity is goog and does not need any correction
+
+Cycles 51-165 the salinity is unajustable  and PSAL_ADJUSTED_QC=4
+
+1. Correction to apply ? => choose **NO CORRECTION**
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/d466beaa-4c0b-4e22-8bc9-008717be7d22)
+
+2. SET ADJUSTED_QC   => choose **CHANGE** 
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/255a816f-4756-44bd-92e8-d801523eb972)
+
+ and set PSAL_ADJUSTED_QC=4 for cycle 51-165
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/fdc8c9c3-e8b2-482e-8186-1c31fd9d1917)
+
+CHANGE DEFAULT PSAL_ADJUSTED_QC FOR OTHER CYCLES ? => choose **NO**
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/496c09aa-ea2e-4162-b3e3-89b3c7af189c)
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/2949af6d-5dd4-4a8f-aba5-00f74d70eed4)
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/c8697ecd-dc27-4069-8878-1a69a7b3772b)
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/24957999-d246-4d71-88fd-265872f44a40)
+
+![image](https://github.com/euroargodev/dm_floats/assets/38859979/15776c06-b385-4237-808c-04d2b4cdb689)
+
+
