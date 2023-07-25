@@ -1,6 +1,6 @@
-Dialog boxes from MAIN-write_dmqc.m
+How to answer the interactive dialog boxes from MAIN-write_dmqc.m ?
 
-Example:
+Example for a 2000m core float: 
 
 _Cycles 1-50:  the salinity is good and does not need any correction_
 
